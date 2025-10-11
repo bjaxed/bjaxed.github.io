@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/testblog/some-other-page/"}
+---
+
+Test link page
