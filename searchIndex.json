@@ -1,15 +1,15 @@
 [
 {
 		"title": "Index",
-		"date":"Sat Oct 11 2025 11:35:09 GMT+0000 (Coordinated Universal Time)",
+		"date":"Sat Oct 11 2025 11:37:08 GMT+0000 (Coordinated Universal Time)",
 		"url":"/",
-		"content": "Solo Gaming - RPG Blogs\nA place for rambling.. and stuff\ntest in place.. see if it works..\ntest again to see if a PR happens",
+		"content": "Solo Gaming - RPG Blogs\nA place for rambling.. and stuff\ntest in place.. see if it works..\ntest again to see if a PR happens\nlink to <a class=\"internal-link\" target=\"\" data-note-icon=\"\" href=\"/testblog/some-other-page/\">Some other page</a>",
 		"tags": [ "note","gardenEntry"]
 },
 
 {
 		"title": "Some other page",
-		"date":"Sat Oct 11 2025 11:35:09 GMT+0000 (Coordinated Universal Time)",
+		"date":"Sat Oct 11 2025 11:37:08 GMT+0000 (Coordinated Universal Time)",
 		"url":"/testblog/some-other-page/",
 		"content": "Test link page",
 		"tags": [ "note"]
